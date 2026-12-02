@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Downloaded/generated data (keep dataset loaders and metadata tracked)
+datasets
+datasets/**/raw/
+datasets/**/processed/
+datasets/**/downloads/
+datasets/**/cache/
+datasets/**/renders/
+datasets/**/*.npy
+datasets/**/*.npz
+datasets/**/*.h5
+datasets/**/*.hdf5
+datasets/**/*.ply
+datasets/**/*.pcd
+datasets/**/*.obj
+datasets/**/*.off
+datasets/**/*.stl
+datasets/**/*.glb
+datasets/**/*.zip
+datasets/**/*.tar
+datasets/**/*.tar.gz
+
+# Training outputs and checkpoints
+checkpoints/
+outputs/
+experiments/
+runs/
+logs/
+wandb/
+lightning_logs/
+tensorboard/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.onnx
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+.ipynb_checkpoints/

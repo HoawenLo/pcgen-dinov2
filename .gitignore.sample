@@ -1,0 +1,13 @@
+# Suggested Git ignore rules. Apply only after reviewing your repository structure.
+# Restricted original datasets, renders, and checkpoints should not be committed.
+datasets/
+**/*.zip
+**/*.obj
+**/*.off
+**/*.mtl
+**/*.binvox
+**/*.pt
+**/*.pth
+**/*.ckpt
+**/__pycache__/
+*.pyc
